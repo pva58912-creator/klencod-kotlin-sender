@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#12171b"
+    android:orientation="vertical" android:padding="24dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="SMS Bridge" android:textSize="24sp" android:textStyle="bold" android:textColor="#e8edf0"
+        android:layout_marginBottom="20dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/bg_card" android:padding="18dp" android:orientation="vertical">
+
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <View android:layout_width="12dp" android:layout_height="12dp" android:background="@drawable/bg_dot"
+                android:layout_marginEnd="8dp"/>
+            <TextView android:id="@+id/statusText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="متصل" android:textColor="#e8edf0" android:textSize="18sp" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/deviceName" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#98a4ad" android:textSize="14sp" android:layout_marginTop="6dp"/>
+
+        <TextView android:id="@+id/queueText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#98a4ad" android:textSize="13sp" android:layout_marginTop="10dp"/>
+    </LinearLayout>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="يرسل التطبيق الرسائل القادمة من الآن تلقائياً. أبقِ التطبيق مثبتاً دون حذفه."
+        android:textColor="#6b7680" android:textSize="12sp" android:layout_marginTop="16dp"/>
+
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+    <Button android:id="@+id/unpairBtn" android:layout_width="match_parent" android:layout_height="52dp"
+        android:text="إلغاء الربط" android:textColor="#ffffff" android:backgroundTint="#7a2f2f"/>
+</LinearLayout>
