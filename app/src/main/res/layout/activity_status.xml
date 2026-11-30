@@ -32,5 +32,7 @@
     <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
 
     <Button android:id="@+id/unpairBtn" android:layout_width="match_parent" android:layout_height="52dp"
-        android:text="إلغاء الربط" android:textColor="#ffffff" android:backgroundTint="#7a2f2f"/>
+      
+      android:text="إلغاء الربط" android:textColor="#ffffff" android:backgroundTint="#7a2f2f"/>
+  <View android:id="@+id/statusDot" android:layout_width="10dp" android:layout_height="10dp" android:background="@drawable/bg_dot" />
 </LinearLayout>
